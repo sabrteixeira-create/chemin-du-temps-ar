@@ -1,0 +1,23 @@
+{
+  "type": "PLANAR",
+  "properties": {
+    "top": 0,
+    "left": 270,
+    "width": 2010,
+    "height": 2680,
+    "isRotated": false,
+    "originalWidth": 2480,
+    "originalHeight": 2680
+  },
+  "imagePath": "image-targets/TARGET_AR_luminance.png",
+  "metadata": null,
+  "name": "TARGET_AR",
+  "resources": {
+    "originalImage": "TARGET_AR_original.png",
+    "croppedImage": "TARGET_AR_cropped.png",
+    "thumbnailImage": "TARGET_AR_thumbnail.png",
+    "luminanceImage": "TARGET_AR_luminance.png"
+  },
+  "created": 1796629069900,
+  "updated": 1796629314629
+}
